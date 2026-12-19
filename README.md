@@ -58,6 +58,8 @@ CodeZero is connected to OpenRouter in VS Code, but this project work was not pe
 - This version has email/password sign-in but no password reset, email verification, currency preference or automated MongoDB/OpenRouter integration tests. Names are unique within each account.
 - Before sharing screenshots, use sample data only; the app stores entries in the local MongoDB database.
 
-## GitHub submission
+## Screenshot
 
-To submit, create a public GitHub repository under your account, push this project, add a real screenshot or demo link, and share the repository URL with the recruiter. A public repository and hosted demo have not yet been created.
+![SubTrack dashboard preview with sample subscriptions](screenshots/dashboard.svg)
+
+The preview uses fictional sample subscription data.
