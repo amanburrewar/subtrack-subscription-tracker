@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">SubTrack login screen preview</title>
+  <desc id="desc">SubTrack sign-in screen with email and password fields and a create account link.</desc>
+  <rect width="1200" height="800" fill="#f5f6f2"/>
+  <rect x="385" y="92" width="430" height="616" rx="15" fill="#fff" stroke="#e8ebe5"/>
+  <rect x="423" y="130" width="30" height="30" rx="9" fill="#4e6957"/>
+  <text x="438" y="152" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#fff">s</text>
+  <text x="464" y="152" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#252923">subtrack</text>
+  <rect x="423" y="212" width="48" height="48" rx="13" fill="#eff3ee"/>
+  <text x="447" y="245" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#536d5a">◷</text>
+  <text x="423" y="302" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#252923">Welcome back</text>
+  <text x="423" y="328" font-family="Arial,sans-serif" font-size="13" fill="#858b82">Sign in to see your subscriptions.</text>
+  <text x="423" y="378" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="#52594f">Email address</text>
+  <rect x="423" y="391" width="354" height="44" rx="7" fill="#fff" stroke="#e3e6df"/>
+  <text x="438" y="418" font-family="Arial,sans-serif" font-size="12" fill="#9a9e96">you@example.com</text>
+  <text x="423" y="474" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="#52594f">Password</text>
+  <rect x="423" y="487" width="354" height="44" rx="7" fill="#fff" stroke="#e3e6df"/>
+  <text x="438" y="515" font-family="Arial,sans-serif" font-size="14" letter-spacing="2" fill="#9a9e96">••••••••••</text>
+  <rect x="423" y="558" width="354" height="44" rx="8" fill="#4c6654"/>
+  <text x="600" y="585" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#fff">Sign in</text>
+  <text x="600" y="636" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#747b72">New to SubTrack?</text>
+  <text x="600" y="658" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#4c6654">Create an account</text>
+  <text x="600" y="688" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#9a9e96">Your subscriptions stay private to you.</text>
+</svg>

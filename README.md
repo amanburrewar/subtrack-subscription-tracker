@@ -62,4 +62,8 @@ CodeZero is connected to OpenRouter in VS Code, but this project work was not pe
 
 ![SubTrack dashboard preview with sample subscriptions](screenshots/dashboard.svg)
 
-The preview uses fictional sample subscription data.
+### Login screen
+
+![SubTrack login screen preview](screenshots/login.svg)
+
+These are illustrative previews of the SubTrack screens. The dashboard preview uses fictional sample subscription data.
