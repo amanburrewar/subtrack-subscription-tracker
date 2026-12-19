@@ -42,9 +42,13 @@ If MongoDB is not running, the API exits with a readable connection error and th
 
 The AI panel sends subscription name, category, cost, cycle, and renewal date to OpenRouter only when you request an insight. Keep the OpenRouter key in `.env`; never add it to React files or commit it. Set `OPENROUTER_MODEL` to a model available to your account. The current default is `google/gemma-4-31b-it:free`, with `openrouter/free` as a fallback.
 
-## Screenshots / demo
+## Screenshot
 
-No screenshot is included yet. Before submission, capture the dashboard with sample data and place the image in `screenshots/`, then link it here. Do not use real subscription or account information in screenshots.
+![SubTrack dashboard preview with sample subscriptions](screenshots/dashboard.svg)
+
+### Login screen
+
+![SubTrack login screen preview](screenshots/login.svg)
 
 ## AI development experience — Code0
 
