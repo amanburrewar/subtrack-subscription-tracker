@@ -50,6 +50,8 @@ The AI panel sends subscription name, category, cost, cycle, and renewal date to
 
 ![SubTrack login screen preview](screenshots/login.svg)
 
+These are illustrative previews of the SubTrack screens. The dashboard preview uses fictional sample subscription data.
+
 ## AI development experience — Code0
 
 CodeZero is connected to OpenRouter in VS Code, but this project work was not performed through the CodeZero extension. No CodeZero development activities are claimed here. Before submission, use CodeZero on this repository for 3–5 tasks and replace this note with what you asked it, what it suggested, what you independently verified, and the outcome. Possible tasks: trace renewal date logic and review Jan 31/leap-year behavior; review API validation and account scoping; inspect error handling for OpenRouter failures; review the AI response rendering; explain the application architecture. Only list tasks you actually complete with CodeZero.
@@ -61,13 +63,3 @@ CodeZero is connected to OpenRouter in VS Code, but this project work was not pe
 - Manual end-to-end checks still require local MongoDB and a valid OpenRouter key: register/login, add/remove subscriptions, duplicate-name and invalid-cost rejection, totals, next-seven-day renewals, persistence after restart, and each AI panel tool.
 - This version has email/password sign-in but no password reset, email verification, currency preference or automated MongoDB/OpenRouter integration tests. Names are unique within each account.
 - Before sharing screenshots, use sample data only; the app stores entries in the local MongoDB database.
-
-## Screenshot
-
-![SubTrack dashboard preview with sample subscriptions](screenshots/dashboard.svg)
-
-### Login screen
-
-![SubTrack login screen preview](screenshots/login.svg)
-
-These are illustrative previews of the SubTrack screens. The dashboard preview uses fictional sample subscription data.
